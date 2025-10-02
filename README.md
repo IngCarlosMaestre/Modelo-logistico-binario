@@ -1,1 +1,1 @@
-# Modelo
+# modelo-logistico-binario
