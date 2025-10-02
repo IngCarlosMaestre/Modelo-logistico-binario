@@ -8,7 +8,7 @@
   <script src="https://cdn.jsdelivr.net/npm/alpinejs@2.8.2/dist/alpine.min.js" defer></script>
   <link rel="icon" href="{{ url_for('static', filename='img/logo.png') }}" type="image/png">
   <style>
-    /* Fondo animado */
+
     .background {
       background: linear-gradient(to bottom, #2b6cb0, #63b3ed);
       position: absolute;
@@ -26,7 +26,7 @@
       100% { background: linear-gradient(to bottom, #2b6cb0, #63b3ed); }
     }
 
-    /* Sol animado */
+
     .sun {
       position: absolute;
       top: 10%;
@@ -44,7 +44,6 @@
       50% { top: 20%; opacity: 0.7; }
     }
 
-    /* Tierra giratoria */
     .earth {
       position: absolute;
       top: 35%;
@@ -63,7 +62,7 @@
       100% { transform: translateX(-50%) rotate(360deg); }
     }
 
-    /* Nubes animadas */
+
     .clouds, .clouds-2, .clouds-3 {
       position: absolute;
       background: url('https://cdn.pixabay.com/photo/2016/02/19/10/41/clouds-1209593_960_720.png') repeat-x;
@@ -79,7 +78,6 @@
       100% { left: 100%; }
     }
 
-    /* Estilo general del contenido */
     .content {
       position: relative;
       z-index: 10;
@@ -103,7 +101,7 @@
       text-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
     }
 
-    /* Navbar mejorado */
+   
     nav {
       background-color: #4a5568;
     }
@@ -121,12 +119,11 @@
 </head>
 <body class="bg-gray-100 font-sans leading-normal tracking-wide">
   
-  
-  <!-- Navbar -->
+
   <nav class="bg-gradient-to-r from-yellow-400 via-orange-300 to-red-400 shadow-lg sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between h-16 items-center">
-        <!-- Logo / Marca -->
+
         <div class="flex-shrink-0 flex items-center text-white font-bold text-xl">
           <svg class="w-8 h-8 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M6.05 17.95l-1.414 1.414m0-13.435L6.05 6.05m13.435 13.435l-1.414-1.414M12 8a4 4 0 100 8 4 4 0 000-8z"/>
@@ -134,7 +131,7 @@
           UVA Insight
         </div>
 
-        <!-- Enlaces -->
+
         <div class="hidden md:flex space-x-8 text-white font-medium">
           <a href="{{ url_for('index') }}" class="hover:text-yellow-100 transition duration-300 ease-in-out">Inicio</a>
           <a href="{{ url_for('diarios') }}" class="hover:text-yellow-100 transition duration-300 ease-in-out">Datos Diarios</a>
@@ -142,7 +139,7 @@
 
         </div>
         
-        <!-- Menú móvil -->
+
         <div class="md:hidden">
           <button id="menu-btn" class="text-white focus:outline-none focus:ring-2 focus:ring-white">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -153,7 +150,7 @@
       </div>
     </div>
 
-    <!-- Menú móvil -->
+
     <div id="mobile-menu" class="md:hidden hidden px-4 pb-4 bg-yellow-100 text-orange-900 font-semibold space-y-2">
       <a href="{{ url_for('index') }}" class="hover:text-yellow-100 transition duration-300 ease-in-out">Inicio</a>
       <a href="{{ url_for('diarios') }}" class="hover:text-yellow-100 transition duration-300 ease-in-out">Datos Diarios</a>
@@ -170,7 +167,7 @@
     </script>
   </nav>
 
-  <!-- Elementos animados -->
+
   <div class="background"></div>
   <div class="sun"></div>
   <div class="earth"></div>
@@ -178,16 +175,16 @@
   <div class="clouds-2"></div>
   <div class="clouds-3"></div>
 
-  <!-- Contenido Principal -->
+
   <section class="content">
     <h1>¿Qué son los Rayos UVA?</h1>
     <p>Explora los efectos, beneficios y riesgos de la radiación ultravioleta tipo A, una de las formas de energía solar más influyentes en la vida humana.</p>
   </section>
 
-  <!-- Sección Explicativa -->
+
   <section class="bg-white text-gray-800 py-20 px-6 md:px-16 space-y-16">
 
-    <!-- Qué son los Rayos UVA -->
+
     <div class="grid md:grid-cols-2 gap-12 items-center">
       <img src="https://www.ucr.ac.cr/medios/fotos/2019/dsc_70445c6203094d851.jpg" alt="Rayos UVA ilustración" class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
       <div>
@@ -198,7 +195,7 @@
       </div>
     </div>
 
-    <!-- Diferencias -->
+ 
     <div class="grid md:grid-cols-2 gap-12 items-center">
       <div>
         <h2 class="text-3xl font-semibold text-gray-700 mb-4">Tipos de rayos UV</h2>
@@ -211,7 +208,7 @@
       <img src="https://www.antena3.com/newa3flash/modulos_blancos/uploader/uploads/radiaciones-solares.jpg" alt="Tipos de rayos UV" class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
     </div>
 
-    <!-- Efectos y beneficios -->
+
     <div class="grid md:grid-cols-2 gap-12 items-center">
       <img src="https://img.freepik.com/vector-premium/concepto-proteccion-solar-ultravioleta-radiacion-ultravioleta-personajes-escudos-reflejan-luz-sol-paseo-familiar-paraguas-mujer-bronceada-chaise-longue-cuidado-salud-piel-ilustracion-vector-gente-dibujos-animados_87771-12393.jpg" alt="Efectos en la piel" class="rounded-lg shadow-xl hover:scale-105 transition-transform duration-300 ease-in-out">
       <div>

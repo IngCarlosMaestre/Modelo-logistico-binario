@@ -5,14 +5,13 @@ import base64
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, confusion_matrix
-import numpy as np  # Agregar esta línea para importar numpy
+import numpy as np  
 import matplotlib
-matplotlib.use('Agg')  # 👈 Esto evita el error de NSWindow
+matplotlib.use('Agg') 
 import matplotlib.pyplot as plt
-import io
+
 import base64
 
-import os
 
 
 

@@ -10,7 +10,6 @@
 </head>
 
 <style>
-  /* Fondo animado */
   .background {
     background: linear-gradient(to bottom, #2b6cb0, #63b3ed);
     position: absolute;
@@ -28,7 +27,7 @@
     100% { background: linear-gradient(to bottom, #2b6cb0, #63b3ed); }
   }
 
-  /* Sol animado */
+
   .sun {
     position: absolute;
     top: 10%;
@@ -46,7 +45,7 @@
     50% { top: 20%; opacity: 0.7; }
   }
 
-  /* Tierra giratoria */
+
   .earth {
     position: absolute;
     top: 35%;
@@ -65,7 +64,7 @@
     100% { transform: translateX(-50%) rotate(360deg); }
   }
 
-  /* Nubes animadas */
+
   .clouds, .clouds-2, .clouds-3 {
     position: absolute;
     background: url('https://cdn.pixabay.com/photo/2016/02/19/10/41/clouds-1209593_960_720.png') repeat-x;
@@ -81,7 +80,7 @@
     100% { left: 100%; }
   }
 
-  /* Estilo general del contenido */
+
   .content {
     position: relative;
     z-index: 10;
@@ -105,7 +104,7 @@
     text-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
   }
 
-  /* Navbar mejorado */
+
   nav {
     background-color: #4a5568;
   }
@@ -122,11 +121,11 @@
 </style>
 <body class="bg-gray-100 font-sans leading-normal tracking-wide">
   
-  <!-- Navbar -->
+
   <nav class="bg-gradient-to-r from-yellow-400 via-orange-300 to-red-400 shadow-lg sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between h-16 items-center">
-        <!-- Logo / Marca -->
+
         <div class="flex-shrink-0 flex items-center text-white font-bold text-xl">
           <svg class="w-8 h-8 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M6.05 17.95l-1.414 1.414m0-13.435L6.05 6.05m13.435 13.435l-1.414-1.414M12 8a4 4 0 100 8 4 4 0 000-8z"/>
@@ -134,7 +133,7 @@
           UVA Insight
         </div>
 
-        <!-- Enlaces -->
+
         <div class="hidden md:flex space-x-8 text-white font-medium">
           <a href="{{ url_for('index') }}" class="hover:text-yellow-100 transition duration-300 ease-in-out">Inicio</a>
           <a href="{{ url_for('diarios') }}" class="hover:text-yellow-100 transition duration-300 ease-in-out">Datos Diarios</a>
@@ -142,7 +141,7 @@
 
         </div>
         
-        <!-- Menú móvil -->
+
         <div class="md:hidden">
           <button id="menu-btn" class="text-white focus:outline-none focus:ring-2 focus:ring-white">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -153,7 +152,6 @@
       </div>
     </div>
 
-    <!-- Menú móvil -->
     <div id="mobile-menu" class="md:hidden hidden px-4 pb-4 bg-yellow-100 text-orange-900 font-semibold space-y-2">
       <a href="{{ url_for('index') }}" class="hover:text-yellow-100 transition duration-300 ease-in-out">Inicio</a>
 
@@ -173,13 +171,13 @@
 
   <div class="max-w-5xl mx-auto py-12 px-6 space-y-10">
     
-    <!-- Título principal -->
+
     <header class="text-center">
       <h1 class="text-4xl font-bold text-gray-800 mb-2">Procedimiento del Análisis de Radiación UVA</h1>
       <p class="text-lg text-gray-600">Descripción detallada del funcionamiento del sistema y sus componentes.</p>
     </header>
 
-    <!-- Paso 1 -->
+
     <section class="bg-white shadow rounded-xl p-6">
       <h2 class="text-2xl font-semibold text-blue-700 mb-4">1. Carga del Archivo CSV</h2>
       <p class="mb-2">El sistema inicia cuando el usuario carga un archivo con datos históricos de radiación UVA. Este archivo debe contener las siguientes columnas:</p>
@@ -191,7 +189,6 @@
       </ul>
     </section>
 
-    <!-- Paso 2 -->
     <section class="bg-white shadow rounded-xl p-6">
       <h2 class="text-2xl font-semibold text-blue-700 mb-4">2. Procesamiento del Archivo</h2>
       <p>Una vez cargado el archivo, se procesa automáticamente. Se crea una nueva columna binaria <code>high_uv</code> donde:</p>
@@ -201,7 +198,7 @@
       </ul>
     </section>
 
-    <!-- Paso 3 -->
+
     <section class="bg-white shadow rounded-xl p-6">
       <h2 class="text-2xl font-semibold text-blue-700 mb-4">3. Entrenamiento del Modelo</h2>
       <p>Se utiliza una regresión logística binaria para entrenar un modelo predictivo con las variables:</p>
@@ -213,7 +210,6 @@
       <p>El modelo aprende de los datos históricos para calcular la probabilidad de que ocurra una alta radiación UVA en una fecha determinada.</p>
     </section>
 
-    <!-- Paso 4 -->
     <section class="bg-white shadow rounded-xl p-6">
       <h2 class="text-2xl font-semibold text-blue-700 mb-4">4. Resultados del Modelo</h2>
       <p>Luego del entrenamiento, el sistema genera varios resultados de análisis:</p>
@@ -225,7 +221,7 @@
       </ul>
     </section>
 
-    <!-- Paso 5 -->
+
     <section class="bg-white shadow rounded-xl p-6">
       <h2 class="text-2xl font-semibold text-blue-700 mb-4">5. Predicción por Fecha</h2>
       <p>El usuario puede ingresar una fecha específica. El modelo calcula:</p>
@@ -235,7 +231,7 @@
       </ul>
     </section>
 
-    <!-- Paso 6 -->
+
     <section class="bg-white shadow rounded-xl p-6">
       <h2 class="text-2xl font-semibold text-blue-700 mb-4">6. Recomendaciones y Uso</h2>
       <p>Este modelo es útil como herramienta de apoyo para:</p>
@@ -247,7 +243,6 @@
       <p class="mt-2 text-sm text-gray-500">Importante: los resultados no sustituyen un estudio meteorológico profesional, pero sirven como una guía preventiva basada en datos históricos.</p>
     </section>
 
-    <!-- Botón de regreso -->
     <div class="text-center pt-6">
       <a href="{{ url_for('diarios') }}" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-3 rounded-lg transition duration-300">
         Volver al análisis
